@@ -1,6 +1,6 @@
 function validateForm() {
-    let name = document.getElementById("name").value;
-    let grade = document.getElementById("grade").value;
+    let name = document.getElementById("NAME").value;
+    let grade = document.getElementById("GRADEE").value;
 
     if (name === "" || grade === "") {
         alert("Please fill in all fields.");
